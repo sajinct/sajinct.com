@@ -27,6 +27,8 @@ For a different deployment address, set `SITE_URL` when building. Without it, me
 ## Editing
 
 - `index.html`: page content and metadata
+- `downloads/index.html`: Windows 64-bit and 32-bit RustDesk download page
+- `css/downloads.css`: download page styling
 - `css/style.css`: layout, colors, and responsive styling
 - `js/main.js`: mobile navigation and footer year
 - `assets/`: favicon and existing social preview image
@@ -34,6 +36,10 @@ For a different deployment address, set `SITE_URL` when building. Without it, me
 The `.openai/hosting.json` file records the separate private Sites review deployment; GitHub Pages does not use it.
 
 ## RustDesk downloads
+
+The public [downloads page](https://sajinct.com/downloads/) lists both Windows
+architectures, installation steps, and source/verification links. It is linked
+from the main navigation. Local preview uses the same `/downloads/` path.
 
 ### Windows 64-bit: single vendor-signed Inzoft installer
 

@@ -1,0 +1,44 @@
+.downloads-page .nav__links [aria-current="page"]{color:var(--accent)}
+.downloads-main{max-width:1060px}
+.downloads-intro{padding-block:72px 42px;max-width:760px}
+.downloads-intro .eyebrow{margin-bottom:22px;font-size:14px}
+.downloads-intro h1{font-size:clamp(40px,5.5vw,66px);line-height:1.09}
+.downloads-lead{font-size:18px;line-height:1.8;margin-top:25px;max-width:630px}
+.downloads-server{margin-top:18px;font-size:14px}
+.downloads-page code{font-family:var(--mono);font-size:.9em;color:var(--text);overflow-wrap:anywhere}
+.download-options{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.download-card{padding:30px;background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.download-card__top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:25px}
+.download-platform{font:14px var(--mono);color:var(--muted)}
+.download-label{font-size:13px;border:1px solid var(--line);padding:3px 9px;color:var(--muted)}
+.download-card h2{font-size:34px;letter-spacing:-.035em;margin-bottom:15px}
+.download-card>p{font-size:16px;line-height:1.8}
+.download-specs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:22px 0;margin:21px 0 25px;border-block:1px solid var(--line)}
+.download-specs dt{font-size:13px;color:var(--muted);margin-bottom:5px}
+.download-specs dd{margin:0;font-size:14px;color:var(--text)}
+.download-button{font-size:15px;justify-content:center;text-align:center;min-height:52px;margin-top:auto;gap:0}
+.download-button--secondary{background:transparent;color:var(--accent);border-color:#74604e}
+.download-button--secondary:hover{background:#30251e}
+.download-card .download-card__note{font-size:13px;text-align:center;margin-top:14px}
+.filename-note{border-left:3px solid var(--accent);padding:20px 24px;background:var(--surface-deep);margin-top:28px}
+.filename-note h2{font:600 16px/1.6 var(--sans);letter-spacing:0;margin-bottom:7px}
+.filename-note p{font-size:15px;line-height:1.85;max-width:810px}
+.download-help{display:grid;grid-template-columns:1.15fr 1fr;gap:65px;padding-block:64px 75px}
+.install-steps>.eyebrow{font-size:14px;margin-bottom:15px}
+.install-steps h2{font-size:34px;margin-bottom:28px}
+.install-steps ol{padding-left:22px;margin:0}
+.install-steps li{padding-left:8px;margin-bottom:23px}
+.install-steps li::marker{color:var(--accent);font-family:var(--mono);font-size:14px}
+.install-steps li strong{display:block;font-weight:500;font-size:16px;margin-bottom:7px}
+.install-steps li span{display:block;color:var(--muted);font-size:15px;line-height:1.85}
+.download-consent{font-size:14px;border-top:1px solid var(--line);padding-top:20px;margin-top:27px;line-height:1.9}
+.download-questions{padding-top:6px}
+.download-questions>h2{font:500 18px/1.5 var(--sans);letter-spacing:0;margin-bottom:21px}
+.download-questions details{border-top:1px solid var(--line);padding-block:18px}
+.download-questions details:last-child{border-bottom:1px solid var(--line)}
+.download-questions summary{font-size:15px;padding-right:8px}
+.download-questions details p{font-size:14px;line-height:1.9;margin-top:14px}
+.download-questions a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:800px){.download-help{gap:35px;grid-template-columns:1fr}.download-questions{padding-top:0}.downloads-intro{padding-top:52px}.download-card{padding:23px}.download-specs{grid-template-columns:1fr 1fr}.download-specs>div:last-child{grid-column:1/-1}.download-card h2{font-size:30px}}
+@media(max-width:600px){.download-options{grid-template-columns:1fr;gap:20px}.download-card{padding:26px}.download-specs{grid-template-columns:1fr 1fr 1fr}.download-specs>div:last-child{grid-column:auto}.downloads-lead{font-size:16px}.download-help{padding-block:44px 52px}.filename-note{padding:18px 19px}.downloads-intro h1{font-size:clamp(38px,9vw,52px)}}
+@media(max-width:360px){.download-card{padding:20px}.download-specs{gap:7px}.download-specs dd{font-size:13px}.download-button{font-size:14px}}

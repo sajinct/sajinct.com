@@ -22,7 +22,7 @@
         toggle.focus();
       }
     });
-    const mobile = window.matchMedia('(max-width: 540px)');
+    const mobile = window.matchMedia('(max-width: 760px)');
     mobile.addEventListener('change', () => {
       const focusedLink = navigation.contains(document.activeElement);
       setOpen(false);

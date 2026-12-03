@@ -8,8 +8,12 @@ http.createServer((req,res) => {
   try { pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname); }
   catch { res.writeHead(400); res.end(); return; }
   if (pathname === '/') pathname = '/index.html';
-  if (!/^\/(index\.html|robots\.txt|sitemap\.xml|(?:css|js|assets)\/[^/]+)$/.test(pathname)) { res.writeHead(404); res.end(); return; }
+  if (pathname === '/downloads') { res.writeHead(302, {'Location':'/downloads/'}); res.end(); return; }
+  if (pathname === '/downloads/') pathname = '/downloads/index.html';
+  if (pathname.includes('\\') || pathname.split('/').some(part => part === '..' || part === '.')) { res.writeHead(404); res.end(); return; }
+  if (!/^\/(index\.html|downloads\/index\.html|robots\.txt|sitemap\.xml|(?:css|js|assets)\/.+)$/.test(pathname)) { res.writeHead(404); res.end(); return; }
   const file = path.join(root, pathname);
+  if (!file.startsWith(root + path.sep)) { res.writeHead(404); res.end(); return; }
   fs.readFile(file, (error, body) => {
     if (error) {res.writeHead(404); res.end('Not found'); return;}
     res.writeHead(200, {'Content-Type':types[path.extname(file)] || 'application/octet-stream','Cache-Control':'no-store'});
