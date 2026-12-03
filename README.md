@@ -35,7 +35,7 @@ The `.openai/hosting.json` file records the separate private Sites review deploy
 
 ## RustDesk downloads
 
-### Recommended: single vendor-signed Inzoft installer
+### Windows 64-bit: single vendor-signed Inzoft installer
 
 [Download the single EXE](https://sajinct.com/assets/rustdesk-host%3Drustdesk.inzoft.com%2Ckey%3D1tReBzyI0r45BmcCQf5XvZsGQldYOklYNjmtHUrI6tI%3D%2C-install.exe).
 
@@ -53,6 +53,25 @@ the absence of SmartScreen warnings.
 The EXE's SHA-256 is
 `8555777215510d83d2d61c9dc984e4fcc838bd7e79f9d18a42585431f5e8bb47`.
 It matches the official original binary; only its filename differs.
+
+### Windows 32-bit: single vendor-signed legacy installer
+
+[Download the 32-bit EXE](https://sajinct.com/assets/x86/rustdesk-host%3Drustdesk.inzoft.com%2Ckey%3D1tReBzyI0r45BmcCQf5XvZsGQldYOklYNjmtHUrI6tI%3D%2C-install.exe).
+
+This is the unmodified official **RustDesk 1.5.3 x86 Sciter legacy client** for
+32-bit Windows, configured for the same `rustdesk.inzoft.com` server and public
+key through its filename. Keep the complete filename unchanged until installation
+finishes. No ZIP or command script is required. The server supplies the relay.
+
+Its x86 PE architecture, valid **PURSLANE** Authenticode signature, official
+release checksum, and upstream filename-configuration behavior were checked on
+3 December 2026. Installation on a 32-bit Windows computer and an end-to-end remote
+session have not been tested. An existing explicit relay setting may need to be
+cleared or set to `rustdesk.inzoft.com:21117`.
+
+- [32-bit source, licence, and installation notes](assets/x86/README.md)
+- [32-bit checksum](assets/x86/SHA256SUMS.txt)
+- SHA-256: `5f4a42c16d0326efee52a3bb84649f2d7d08352193266e94bdc10d6a0fd75dc0`
 
 ### Optional ZIP bundle
 
